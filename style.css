@@ -1,0 +1,27 @@
+/* Skye's Bio CSS File */
+#title {
+  color: brown;
+  font-size: 30px;
+}
+img {
+  width: 200px;
+  height: 250px;
+}
+.wrapper {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.card {
+  max-width: 500px;
+  border: none;
+  margin: 10px;
+  padding: 10px;
+}
+
+#skye_card {
+  background-color: beige;
+}
+
+
